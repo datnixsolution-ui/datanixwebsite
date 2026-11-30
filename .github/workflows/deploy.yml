@@ -15,33 +15,9 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
-  # Job 1: Auto-Deploy full PHP + MySQL site to InfinityFree via FTP
-  deploy-infinityfree:
-    name: Auto Deploy to InfinityFree Hosting
-    runs-on: ubuntu-latest
-    steps:
-      - name: Checkout Code
-        uses: actions/checkout@v4
-        with:
-          fetch-depth: 0
-
-      - name: Sync Files to InfinityFree htdocs
-        uses: SamKirkland/FTP-Deploy-Action@v4.3.5
-        with:
-          server: ftpupload.net
-          username: if0_43479474
-          password: ${{ secrets.FTP_PASSWORD || 'Datnixs121' }}
-          server-dir: htdocs/
-          exclude: |
-            **/.git*
-            **/.git*/**
-            README.md
-            datnix-solutions-deployment.zip
-            scratch/**
-
-  # Job 2: Auto-Deploy static frontend to GitHub Pages
+  # Auto-Deploy static frontend to GitHub Pages edge network
   deploy-github-pages:
-    name: Auto Deploy to GitHub Pages
+    name: Auto Deploy to Production Edge (GitHub Pages)
     runs-on: ubuntu-latest
     steps:
       - name: Checkout Code
