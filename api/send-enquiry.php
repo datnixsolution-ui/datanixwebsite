@@ -14,12 +14,12 @@ header('Cache-Control: no-store, no-cache, must-revalidate, private');
 
 // 1. CORS Configuration (Permissive and Robust)
 $trustedOrigins = [
-    'https://datanixwebsite.vercel.app',
-    'https://datanixwebsite.vercel.app',
-    'https://datanixwebsite.vercel.app',
-    'https://datanixwebsite.vercel.app',
-    'http://www.datanixwebsite.vercel.app',
-    'https://www.datanixwebsite.vercel.app',
+    'https://datnixsolution-ui.github.io/datanixwebsite',
+    'https://datnixsolution-ui.github.io/datanixwebsite',
+    'https://datnixsolution-ui.github.io/datanixwebsite',
+    'https://datnixsolution-ui.github.io/datanixwebsite',
+    'http://www.datnixsolution-ui.github.io/datanixwebsite',
+    'https://www.datnixsolution-ui.github.io/datanixwebsite',
     'https://datnixsolution-ui.github.io',
     'http://datnixsolution-ui.github.io',
     'http://localhost:3000',

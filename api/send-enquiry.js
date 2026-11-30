@@ -52,8 +52,8 @@ import os from 'os';
 
 // 1. Trusted Origins Whitelist for CORS
 const TRUSTED_ORIGINS = [
-  'https://datanixwebsite.vercel.app',
-  'https://datanixwebsite.vercel.app',
+  'https://datnixsolution-ui.github.io/datanixwebsite',
+  'https://datnixsolution-ui.github.io/datanixwebsite',
   'http://localhost:3000',
   'http://localhost:5000',
   'http://localhost:5500',

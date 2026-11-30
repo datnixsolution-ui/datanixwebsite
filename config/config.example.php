@@ -21,8 +21,8 @@ return [
 
     'app' => [
         'name'        => 'DATNIX SOLUTIONS Business Management System',
-        'url'         => getenv('APP_URL') ?: 'https://datanixwebsite.vercel.app',
-        'admin_url'   => getenv('ADMIN_URL') ?: 'https://datanixwebsite.vercel.app/admin',
+        'url'         => getenv('APP_URL') ?: 'https://datnixsolution-ui.github.io/datanixwebsite',
+        'admin_url'   => getenv('ADMIN_URL') ?: 'https://datnixsolution-ui.github.io/datanixwebsite/admin',
         'environment' => getenv('APP_ENV') ?: 'production',
         'debug'       => false,
         'secret_key'  => getenv('APP_KEY') ?: '', // Leave empty to auto-generate secure persistent key

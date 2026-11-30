@@ -17,10 +17,10 @@ header('X-Frame-Options: DENY');
 header("Content-Security-Policy: default-src 'none'; frame-ancestors 'none'");
 
 $trustedOrigins = [
-    'https://datanixwebsite.vercel.app',
-    'https://datanixwebsite.vercel.app',
-    'https://datanixwebsite.vercel.app',
-    'https://datanixwebsite.vercel.app',
+    'https://datnixsolution-ui.github.io/datanixwebsite',
+    'https://datnixsolution-ui.github.io/datanixwebsite',
+    'https://datnixsolution-ui.github.io/datanixwebsite',
+    'https://datnixsolution-ui.github.io/datanixwebsite',
     'https://datnixsolution-ui.github.io',
     'http://datnixsolution-ui.github.io',
     'http://localhost:3000',
