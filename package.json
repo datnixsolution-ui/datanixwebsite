@@ -1,0 +1,20 @@
+{
+  "name": "datnix-solutions",
+  "version": "2.3.0",
+  "description": "DATNIX SOLUTIONS - Enterprise Data Entry, BPO Outsourcing, OCR ePUB/XML Conversion and Arabic Data Digitization Partner",
+  "type": "module",
+  "scripts": {
+    "build": "echo 'Vercel build complete'"
+  },
+  "keywords": [
+    "Datnix",
+    "DATNIX",
+    "Datnix Solutions",
+    "BPO",
+    "Data Entry",
+    "OCR Conversion",
+    "Arabic Data Conversion"
+  ],
+  "author": "DATNIX SOLUTIONS",
+  "license": "UNLICENSED"
+}

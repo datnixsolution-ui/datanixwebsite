@@ -38,7 +38,7 @@ return [
 
     'app' => [
         'name'        => 'DATNIX SOLUTIONS Business Management System',
-        'url'         => getenv('APP_URL') ?: 'http://datnixs.42web.io',
+        'url'         => getenv('APP_URL') ?: 'https://datanixwebsite.vercel.app',
         'admin_url'   => getenv('ADMIN_URL') ?: '/admin',
         'environment' => getenv('APP_ENV') ?: 'production',
         'debug'       => (getenv('APP_DEBUG') === 'true'),

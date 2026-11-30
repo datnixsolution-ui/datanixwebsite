@@ -4,17 +4,17 @@
   
   <!-- 1. Homepage (Root) -->
   <url>
-    <loc>https://datnixs.42web.io/</loc>
+    <loc>https://datanixwebsite.vercel.app/</loc>
     <lastmod>2026-11-20</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <image:image>
-      <image:loc>https://datnixs.42web.io/assets/images/datnix-logo.png</image:loc>
+      <image:loc>https://datanixwebsite.vercel.app/assets/images/datnix-logo.png</image:loc>
       <image:title>DATNIX SOLUTIONS Corporate Logo - Data, Process, Performance</image:title>
       <image:caption>DATNIX SOLUTIONS official company logo and business branding</image:caption>
     </image:image>
     <image:image>
-      <image:loc>https://datnixs.42web.io/assets/images/datnix-social-share.png</image:loc>
+      <image:loc>https://datanixwebsite.vercel.app/assets/images/datnix-social-share.png</image:loc>
       <image:title>DATNIX SOLUTIONS - Data Entry Services India &amp; BPO Outsourcing</image:title>
       <image:caption>Top 13th BPO and Data Processing Company in India</image:caption>
     </image:image>
@@ -22,61 +22,61 @@
 
   <!-- 2. Core Company Authority Pages -->
   <url>
-    <loc>https://datnixs.42web.io/about.html</loc>
+    <loc>https://datanixwebsite.vercel.app/about.html</loc>
     <lastmod>2026-11-20</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://datnixs.42web.io/services.html</loc>
+    <loc>https://datanixwebsite.vercel.app/services.html</loc>
     <lastmod>2026-11-20</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.95</priority>
   </url>
   <url>
-    <loc>https://datnixs.42web.io/why-choose-us.html</loc>
+    <loc>https://datanixwebsite.vercel.app/why-choose-us.html</loc>
     <lastmod>2026-11-20</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://datnixs.42web.io/process.html</loc>
+    <loc>https://datanixwebsite.vercel.app/process.html</loc>
     <lastmod>2026-11-20</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://datnixs.42web.io/industries.html</loc>
+    <loc>https://datanixwebsite.vercel.app/industries.html</loc>
     <lastmod>2026-11-20</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://datnixs.42web.io/careers.html</loc>
+    <loc>https://datanixwebsite.vercel.app/careers.html</loc>
     <lastmod>2026-11-20</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.90</priority>
   </url>
   <url>
-    <loc>https://datnixs.42web.io/job-detail.html</loc>
+    <loc>https://datanixwebsite.vercel.app/job-detail.html</loc>
     <lastmod>2026-11-20</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.90</priority>
   </url>
   <url>
-    <loc>https://datnixs.42web.io/careers.php</loc>
+    <loc>https://datanixwebsite.vercel.app/careers.php</loc>
     <lastmod>2026-11-20</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://datnixs.42web.io/job-detail.php</loc>
+    <loc>https://datanixwebsite.vercel.app/job-detail.php</loc>
     <lastmod>2026-11-20</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://datnixs.42web.io/contact.html</loc>
+    <loc>https://datanixwebsite.vercel.app/contact.html</loc>
     <lastmod>2026-11-20</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.90</priority>
@@ -84,61 +84,61 @@
 
   <!-- 3. Specialized Service Landing Pages (High-Intent Commercial Pages) -->
   <url>
-    <loc>https://datnixs.42web.io/service-ocr-epub-xml-conversion.html</loc>
+    <loc>https://datanixwebsite.vercel.app/service-ocr-epub-xml-conversion.html</loc>
     <lastmod>2026-11-20</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.90</priority>
   </url>
   <url>
-    <loc>https://datnixs.42web.io/service-arabic-data-conversion.html</loc>
+    <loc>https://datanixwebsite.vercel.app/service-arabic-data-conversion.html</loc>
     <lastmod>2026-11-20</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.90</priority>
   </url>
   <url>
-    <loc>https://datnixs.42web.io/service-data-entry.html</loc>
+    <loc>https://datanixwebsite.vercel.app/service-data-entry.html</loc>
     <lastmod>2026-11-20</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.90</priority>
   </url>
   <url>
-    <loc>https://datnixs.42web.io/service-data-processing.html</loc>
+    <loc>https://datanixwebsite.vercel.app/service-data-processing.html</loc>
     <lastmod>2026-11-20</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://datnixs.42web.io/service-back-office-support.html</loc>
+    <loc>https://datanixwebsite.vercel.app/service-back-office-support.html</loc>
     <lastmod>2026-11-20</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://datnixs.42web.io/service-document-management.html</loc>
+    <loc>https://datanixwebsite.vercel.app/service-document-management.html</loc>
     <lastmod>2026-11-20</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://datnixs.42web.io/service-web-research.html</loc>
+    <loc>https://datanixwebsite.vercel.app/service-web-research.html</loc>
     <lastmod>2026-11-20</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://datnixs.42web.io/service-ecommerce-data-management.html</loc>
+    <loc>https://datanixwebsite.vercel.app/service-ecommerce-data-management.html</loc>
     <lastmod>2026-11-20</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://datnixs.42web.io/service-data-verification.html</loc>
+    <loc>https://datanixwebsite.vercel.app/service-data-verification.html</loc>
     <lastmod>2026-11-20</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://datnixs.42web.io/service-bpo-process-support.html</loc>
+    <loc>https://datanixwebsite.vercel.app/service-bpo-process-support.html</loc>
     <lastmod>2026-11-20</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
@@ -146,55 +146,55 @@
 
   <!-- 4. Mirrored Services Directory Routes -->
   <url>
-    <loc>https://datnixs.42web.io/services/</loc>
+    <loc>https://datanixwebsite.vercel.app/services/</loc>
     <lastmod>2026-11-20</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
   </url>
   <url>
-    <loc>https://datnixs.42web.io/services/data-entry.html</loc>
+    <loc>https://datanixwebsite.vercel.app/services/data-entry.html</loc>
     <lastmod>2026-11-20</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
   </url>
   <url>
-    <loc>https://datnixs.42web.io/services/data-processing.html</loc>
+    <loc>https://datanixwebsite.vercel.app/services/data-processing.html</loc>
     <lastmod>2026-11-20</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
   </url>
   <url>
-    <loc>https://datnixs.42web.io/services/back-office-support.html</loc>
+    <loc>https://datanixwebsite.vercel.app/services/back-office-support.html</loc>
     <lastmod>2026-11-20</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
   </url>
   <url>
-    <loc>https://datnixs.42web.io/services/document-management.html</loc>
+    <loc>https://datanixwebsite.vercel.app/services/document-management.html</loc>
     <lastmod>2026-11-20</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
   </url>
   <url>
-    <loc>https://datnixs.42web.io/services/web-research.html</loc>
+    <loc>https://datanixwebsite.vercel.app/services/web-research.html</loc>
     <lastmod>2026-11-20</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
   </url>
   <url>
-    <loc>https://datnixs.42web.io/services/ecommerce-data-management.html</loc>
+    <loc>https://datanixwebsite.vercel.app/services/ecommerce-data-management.html</loc>
     <lastmod>2026-11-20</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
   </url>
   <url>
-    <loc>https://datnixs.42web.io/services/data-verification.html</loc>
+    <loc>https://datanixwebsite.vercel.app/services/data-verification.html</loc>
     <lastmod>2026-11-20</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
   </url>
   <url>
-    <loc>https://datnixs.42web.io/services/bpo-process-support.html</loc>
+    <loc>https://datanixwebsite.vercel.app/services/bpo-process-support.html</loc>
     <lastmod>2026-11-20</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
