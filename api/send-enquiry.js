@@ -1,4 +1,4 @@
-﻿/**
+/**
  * DATNIX SOLUTIONS - Hardened Enquiry API Dispatcher
  * Endpoint: POST /api/send-enquiry
  * Runtime: Node.js (Vercel Serverless / AWS Lambda / Edge Compatible)
