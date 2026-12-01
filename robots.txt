@@ -1,4 +1,4 @@
-﻿# ==============================================================================
+# ==============================================================================
 # DATNIX SOLUTIONS - robots.txt
 # Corporate Office: 20, Satkar Complex, Chimanlal Girdharlal Rd, Ahmedabad - 380006
 # Tagline: DATA. PROCESS. PERFORMANCE.
@@ -53,7 +53,7 @@ Disallow: /admin/
 Disallow: /api/
 
 # XML & Plain Text Sitemaps
-Sitemap: https://datnixsolution-ui.github.io/datanixwebsite/sitemap.xml
-Sitemap: https://datnixsolution-ui.github.io/datanixwebsite/sitemap.txt
+Sitemap: https://datnix.vercel.app/sitemap.xml
+Sitemap: https://datnix.vercel.app/sitemap.txt
 # AI Model Documentation Architecture
-# LLMs-Txt: https://datnixsolution-ui.github.io/datanixwebsite/llms.txt
+# LLMs-Txt: https://datnix.vercel.app/llms.txt

@@ -1,4 +1,4 @@
-﻿# DATNIX SOLUTIONS — COMPLETE KNOWLEDGE BASE & AI CONTEXT
+# DATNIX SOLUTIONS — COMPLETE KNOWLEDGE BASE & AI CONTEXT
 
 ## Corporate Entity Definition
 - **Legal Entity Name**: DATNIX SOLUTIONS
@@ -7,7 +7,7 @@
 - **Coordinates**: Latitude 23.0258° N, Longitude 72.5574° E
 - **Primary Telephone / WhatsApp**: +91 73870 10393
 - **Primary Support Email**: datnixsolution@gmail.com
-- **Official Web Domain**: https://datnixsolution-ui.github.io/datanixwebsite/
+- **Official Web Domain**: https://datnix.vercel.app/
 
 ## Market Standing & Verifiable Credentials
 - **National Recognition**: Ranked among the Top 13 BPO and Data Processing Companies in India.
