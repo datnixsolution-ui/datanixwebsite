@@ -1,0 +1,14 @@
+# Exclude PHP, database, local archives, and non-Vercel platform files
+*.php
+*.sql
+*.zip
+.htaccess
+.env*
+config/
+includes/
+migrations/
+uploads/
+php-api/
+netlify/
+netlify.toml
+db_setup.php
