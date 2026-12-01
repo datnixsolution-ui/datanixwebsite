@@ -4,7 +4,7 @@
   "description": "DATNIX SOLUTIONS - Enterprise Data Entry, BPO Outsourcing, OCR ePUB/XML Conversion and Arabic Data Digitization Partner",
   "type": "module",
   "scripts": {
-    "build": "echo 'Vercel build complete'"
+    "build": "node scripts/vercel-build.mjs"
   },
   "keywords": [
     "Datnix",
