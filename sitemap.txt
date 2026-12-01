@@ -6,8 +6,6 @@ https://datnix.vercel.app/process.html
 https://datnix.vercel.app/industries.html
 https://datnix.vercel.app/careers.html
 https://datnix.vercel.app/job-detail.html
-https://datnix.vercel.app/careers.php
-https://datnix.vercel.app/job-detail.php
 https://datnix.vercel.app/contact.html
 https://datnix.vercel.app/service-ocr-epub-xml-conversion.html
 https://datnix.vercel.app/service-arabic-data-conversion.html
@@ -19,7 +17,7 @@ https://datnix.vercel.app/service-web-research.html
 https://datnix.vercel.app/service-ecommerce-data-management.html
 https://datnix.vercel.app/service-data-verification.html
 https://datnix.vercel.app/service-bpo-process-support.html
-https://datnix.vercel.app/services/
+https://datnix.vercel.app/services/index.html
 https://datnix.vercel.app/services/data-entry.html
 https://datnix.vercel.app/services/data-processing.html
 https://datnix.vercel.app/services/back-office-support.html

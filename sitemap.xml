@@ -59,21 +59,9 @@
   </url>
   <url>
     <loc>https://datnix.vercel.app/job-detail.html</loc>
-    <lastmod>2026-11-20</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.90</priority>
-  </url>
-  <url>
-    <loc>https://datnix.vercel.app/careers.php</loc>
-    <lastmod>2026-11-20</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://datnix.vercel.app/job-detail.php</loc>
-    <lastmod>2026-11-20</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
   </url>
   <url>
     <loc>https://datnix.vercel.app/contact.html</loc>
@@ -146,7 +134,7 @@
 
   <!-- 4. Mirrored Services Directory Routes -->
   <url>
-    <loc>https://datnix.vercel.app/services/</loc>
+    <loc>https://datnix.vercel.app/services/index.html</loc>
     <lastmod>2026-11-20</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
