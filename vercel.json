@@ -5,6 +5,73 @@
   "outputDirectory": "public",
   "cleanUrls": false,
   "trailingSlash": false,
+  "redirects": [
+    {
+      "source": "/services",
+      "destination": "/services.html",
+      "permanent": true
+    },
+    {
+      "source": "/services/",
+      "destination": "/services.html",
+      "permanent": true
+    },
+    {
+      "source": "/services/index.html",
+      "destination": "/services.html",
+      "permanent": true
+    },
+    {
+      "source": "/services/arabic-data-conversion.html",
+      "destination": "/service-arabic-data-conversion.html",
+      "permanent": true
+    },
+    {
+      "source": "/services/back-office-support.html",
+      "destination": "/service-back-office-support.html",
+      "permanent": true
+    },
+    {
+      "source": "/services/bpo-process-support.html",
+      "destination": "/service-bpo-process-support.html",
+      "permanent": true
+    },
+    {
+      "source": "/services/data-entry.html",
+      "destination": "/service-data-entry.html",
+      "permanent": true
+    },
+    {
+      "source": "/services/data-processing.html",
+      "destination": "/service-data-processing.html",
+      "permanent": true
+    },
+    {
+      "source": "/services/data-verification.html",
+      "destination": "/service-data-verification.html",
+      "permanent": true
+    },
+    {
+      "source": "/services/document-management.html",
+      "destination": "/service-document-management.html",
+      "permanent": true
+    },
+    {
+      "source": "/services/ecommerce-data-management.html",
+      "destination": "/service-ecommerce-data-management.html",
+      "permanent": true
+    },
+    {
+      "source": "/services/ocr-epub-xml-conversion.html",
+      "destination": "/service-ocr-epub-xml-conversion.html",
+      "permanent": true
+    },
+    {
+      "source": "/services/web-research.html",
+      "destination": "/service-web-research.html",
+      "permanent": true
+    }
+  ],
   "rewrites": [
     {
       "source": "/api/send-enquiry",
@@ -58,6 +125,15 @@
         {
           "key": "Strict-Transport-Security",
           "value": "max-age=31536000; includeSubDomains; preload"
+        }
+      ]
+    },
+    {
+      "source": "/admin/(.*)",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow, noarchive"
         }
       ]
     },

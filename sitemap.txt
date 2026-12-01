@@ -17,12 +17,3 @@ https://datnix.vercel.app/service-web-research.html
 https://datnix.vercel.app/service-ecommerce-data-management.html
 https://datnix.vercel.app/service-data-verification.html
 https://datnix.vercel.app/service-bpo-process-support.html
-https://datnix.vercel.app/services/index.html
-https://datnix.vercel.app/services/data-entry.html
-https://datnix.vercel.app/services/data-processing.html
-https://datnix.vercel.app/services/back-office-support.html
-https://datnix.vercel.app/services/document-management.html
-https://datnix.vercel.app/services/web-research.html
-https://datnix.vercel.app/services/ecommerce-data-management.html
-https://datnix.vercel.app/services/data-verification.html
-https://datnix.vercel.app/services/bpo-process-support.html
